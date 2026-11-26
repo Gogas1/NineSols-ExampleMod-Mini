@@ -1,4 +1,5 @@
 using BepInEx.Logging;
+using System;
 
 namespace ExampleMod;
 
@@ -20,4 +21,5 @@ internal static class Log {
     internal static void Message(object data) => logSource?.LogMessage(data);
 
     internal static void Warning(object data) => logSource?.LogWarning(data);
+    internal static void Exception(Exception ex) => Error($"{ex.Message}\n{ex.StackTrace}");
 }
