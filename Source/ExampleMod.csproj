@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <AssemblyName>ExampleMod</AssemblyName>
         <Description>Example Mod</Description>
@@ -23,7 +23,9 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp">
+		<PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.2" PrivateAssets="all" />
+		
+        <Reference Include="Assembly-CSharp" Publicize="true">
             <HintPath>$(DllPath)/Assembly-CSharp.dll</HintPath>
         </Reference>
         <Reference Include="rcg.rcgmakercore.Runtime">
